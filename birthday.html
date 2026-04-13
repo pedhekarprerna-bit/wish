@@ -1,0 +1,132 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimension C-137 Birthday</title>
+    <style>
+        :root {
+            --portal-green: #97ce4c;
+            --rick-blue: #00b5cc;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+            color: var(--portal-green);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .portal-container {
+            position: relative;
+            width: 260px;
+            height: 260px;
+            margin: 20px 0;
+        }
+
+        .portal {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: repeating-conic-gradient(from 0deg, #97ce4c 0deg 30deg, #4a7c2c 30deg 60deg);
+            border-radius: 50%;
+            animation: portal-spin 2s linear infinite;
+            box-shadow: 0 0 50px var(--portal-green);
+        }
+
+        .rick-head {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 160px;
+            z-index: 2;
+            transform: translate(-50%, -50%);
+            animation: rick-float 3s ease-in-out infinite;
+        }
+
+        @keyframes portal-spin {
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes rick-float {
+            0%, 100% { transform: translate(-50%, -58%); }
+            50% { transform: translate(-50%, -42%); }
+        }
+
+        .message {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 25px;
+            border: 2px solid var(--portal-green);
+            border-radius: 15px;
+            width: 85%;
+            max-width: 450px;
+            box-shadow: 0 0 25px rgba(151, 206, 76, 0.4);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--rick-blue);
+            text-shadow: 2px 2px 0px var(--portal-green);
+            margin: 0 0 10px 0;
+            animation: shake 0.5s infinite;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #fff;
+            margin: 0 0 15px 0;
+        }
+
+        .main-text {
+            font-size: 1.1rem;
+            line-height: 1.5;
+            color: #e0e0e0;
+        }
+
+        .quote {
+            color: var(--portal-green);
+            font-style: italic;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        @keyframes shake {
+            0% { transform: translate(1px, 1px); }
+            50% { transform: translate(-1px, -1px); }
+            100% { transform: translate(1px, 1px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portal-container">
+        <div class="portal"></div>
+        <img src="https://www.pngplay.com/wp-content/uploads/14/Rick-And-Morty-Rick-Sanchez-Transparent-File.png" class="rick-head" alt="Rick">
+    </div>
+
+    <div class="message">
+        <h1>WUBBA LUBBA DUB DUB!</h1>
+        <h2>Happy Birthday!<br>Harish Dada</h2>
+        
+        <p class="main-text">
+            Listen, Harish Dada. I’ve scanned every timeline in the multiverse... and you're officially the <strong>Rickest Rick</strong> there is. 
+        </p>
+        
+        <div class="quote">
+            "To live is to risk it all... especially on your birthday. Now go get schwifty!"
+        </div>
+    </div>
+
+    <p style="margin-top: 20px; font-size: 0.7rem; color: var(--portal-blue); opacity: 0.5; letter-spacing: 2px;">
+        DIMENSION C-137 AUTHENTICATED
+    </p>
+
+</body>
+</html>
